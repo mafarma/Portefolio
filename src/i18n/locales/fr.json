@@ -1,0 +1,99 @@
+{
+  "nav": {
+    "about": "À Propos",
+    "experience": "Expérience",
+    "projects": "Projets",
+    "datalab": "Data Lab",
+    "stack": "Stack",
+    "contact": "Contact"
+  },
+  "common": {
+    "view_projects": "Voir mes projets",
+    "contact_me": "Me contacter",
+    "details": "Détails",
+    "send": "Envoyer le message",
+    "name_label": "Votre Nom",
+    "email_label": "Email",
+    "message_label": "Message",
+    "name_placeholder": "Assiya GANSORE",
+    "email_placeholder": "assiya@gmail.com",
+    "message_placeholder": "Parlez-moi de votre projet..."
+  },
+  "hero": {
+    "subtitle": "Ingénieur IA & Data Scientist | Développeur Mobile Full-Stack",
+    "location": "Ouagadougou, Burkina Faso 🇧🇫",
+    "apps_mobile": "Apps Mobile",
+    "ai_model": "Modèle IA",
+    "pharma_repos": "Dépôts Pharma",
+    "explore": "Explorer"
+  },
+  "about": {
+    "title": "Neural Network",
+    "accent": "Career",
+    "p1": "Passionné par l'intersection entre l'IA et les besoins concrets du Sahel, je bâtis des solutions numériques qui ont un impact réel.",
+    "p2": "Mon parcours a débuté dans l'ingénierie des réseaux télécoms, ce qui m'a donné une compréhension profonde des infrastructures. Aujourd'hui, je combine cette expertise avec le Deep Learning et le Développement Mobile pour transformer la santé et les services en Afrique de l'Ouest.",
+    "p3": "Basé à Ouagadougou, je travaille activement sur des projets de recherche en santé numérique, notamment sur la prédiction des épidémies de paludisme.",
+    "mission": "Mission",
+    "mission_subtitle": "IA pour le développement",
+    "hobby": "Hobby",
+    "hobby_subtitle": "Kung Fu / Wushu (WIP 🥋)",
+    "map_legend": "Points stratégiques d'intervention et de recherche."
+  },
+  "experience": {
+    "title": "Neural",
+    "accent": "Path",
+    "exp1": {
+      "role": "Stage Master 2 — IA Santé",
+      "company": "UVBF",
+      "desc": "Développement d'un modèle de prédiction du paludisme par Deep Learning (PyTorch). Atteinte d'un coefficient R²=0.94."
+    },
+    "exp2": {
+      "role": "Freelance Mobile Full-Stack",
+      "company": "Aucode.BF & FasoCouture",
+      "desc": "Conception et déploiement d'applications mobiles React Native sur le Play Store. Intégration PocketBase et Supabase."
+    },
+    "exp3": {
+      "role": "Développeur Logiciel",
+      "company": "Migration eGESTM",
+      "desc": "Modernisation d'un système legacy : migration de WinDev vers une stack moderne Python/React + PostgreSQL."
+    },
+    "exp4": {
+      "role": "Ingénieur Réseaux",
+      "company": "Infrastructure Opérateurs",
+      "desc": "Gestion et maintenance d'infrastructures réseaux critiques. Optimisation des performances et sécurité."
+    }
+  },
+  "projects": {
+    "title": "3 Labs, ",
+    "accent": "1 Ingénieur",
+    "subtitle": "De la recherche en IA à l'innovation mobile, découvrez mes réalisations.",
+    "ai": "IA RESEARCH",
+    "mobile": "MOBILE",
+    "legacy": "LEGACY"
+  },
+  "stack": {
+    "title": "Command ",
+    "accent": "Center",
+    "subtitle": "Maîtrise technologique et outils de prédilection."
+  },
+  "contact": {
+    "title": "Get In ",
+    "accent": "Touch",
+    "subtitle": "Une idée de projet ? Une collaboration ? N'hésitez pas à me contacter.",
+    "localization": "Localisation",
+    "phone": "Téléphone / WhatsApp",
+    "linkedin_label": "LinkedIn Profile"
+  },
+  "datalab": {
+    "title": "Data",
+    "title_accent": "Lab",
+    "description": "Une immersion directe dans mon expertise IA & Data. Observez en temps réel le comportement des modèles et la performance des infrastructures.",
+    "signature": "SECTION SIGNATURE",
+    "why_lab": "Pourquoi ce Data Lab ?",
+    "reason1": "Démontrer l'expertise technique par l'action.",
+    "reason2": "Simuler des flux complexes pour valider l'UX/UI.",
+    "reason3": "Rendre palpables des concepts abstraits comme le SHAP.",
+    "live_stats": "STATISTIQUES LIVE",
+    "models_trained": "Modèles Entraînés"
+  }
+}

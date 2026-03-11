@@ -1,0 +1,99 @@
+{
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "datalab": "Data Lab",
+    "stack": "Stack",
+    "contact": "Contact"
+  },
+  "common": {
+    "view_projects": "View Projects",
+    "contact_me": "Contact Me",
+    "details": "Details",
+    "send": "Send Message",
+    "name_label": "Your Name",
+    "email_label": "Email",
+    "message_label": "Message",
+    "name_placeholder": "Assiya GANSORE",
+    "email_placeholder": "assiya@gmail.com",
+    "message_placeholder": "Tell me about your project..."
+  },
+  "hero": {
+    "subtitle": "AI Engineer & Data Scientist | Full-Stack Mobile Developer",
+    "location": "Ouagadougou, Burkina Faso 🇧🇫",
+    "apps_mobile": "Mobile Apps",
+    "ai_model": "AI Model",
+    "pharma_repos": "Pharma Repos",
+    "explore": "Explore"
+  },
+  "about": {
+    "title": "Neural Network",
+    "accent": "Career",
+    "p1": "Passionate about the intersection of AI and the real needs of the Sahel, I build digital solutions that have a real impact.",
+    "p2": "My journey began in telecom network engineering, which gave me a deep understanding of infrastructure. Today, I combine this expertise with Deep Learning and Mobile Development to transform health and services in West Africa.",
+    "p3": "Based in Ouagadougou, I am actively working on digital health research projects, specifically on malaria epidemic prediction.",
+    "mission": "Mission",
+    "mission_subtitle": "AI for development",
+    "hobby": "Hobby",
+    "hobby_subtitle": "Kung Fu / Wushu (WIP 🥋)",
+    "map_legend": "Strategic points of intervention and research."
+  },
+  "experience": {
+    "title": "Neural",
+    "accent": "Path",
+    "exp1": {
+      "role": "Master 2 Internship — Health AI",
+      "company": "UVBF",
+      "desc": "Development of a malaria prediction model using Deep Learning (PyTorch). Achieved an R² coefficient of 0.94."
+    },
+    "exp2": {
+      "role": "Full-Stack Mobile Freelancer",
+      "company": "Aucode.BF & FasoCouture",
+      "desc": "Design and deployment of React Native mobile apps on the Play Store. Integrated PocketBase and Supabase."
+    },
+    "exp3": {
+      "role": "Software Developer",
+      "company": "eGESTM Migration",
+      "desc": "Modernization of a legacy system: migration from WinDev to a modern Python/React + PostgreSQL stack."
+    },
+    "exp4": {
+      "role": "Network Engineer",
+      "company": "Operators Infrastructure",
+      "desc": "Management and maintenance of critical network infrastructure. Performance and security optimization."
+    }
+  },
+  "projects": {
+    "title": "3 Labs, ",
+    "accent": "1 Engineer",
+    "subtitle": "From AI research to mobile innovation, discover my achievements.",
+    "ai": "AI RESEARCH",
+    "mobile": "MOBILE",
+    "legacy": "LEGACY"
+  },
+  "stack": {
+    "title": "Command ",
+    "accent": "Center",
+    "subtitle": "Technical mastery and preferred tools."
+  },
+  "contact": {
+    "title": "Get In ",
+    "accent": "Touch",
+    "subtitle": "Project idea? Collaboration? Feel free to contact me.",
+    "localization": "Localization",
+    "phone": "Phone / WhatsApp",
+    "linkedin_label": "LinkedIn Profile"
+  },
+  "datalab": {
+    "title": "Data",
+    "title_accent": "Lab",
+    "description": "Direct immersion in my AI & Data expertise. Real-time monitoring of model behavior and infrastructure performance.",
+    "signature": "SIGNATURE SECTION",
+    "why_lab": "Why this Data Lab?",
+    "reason1": "Demonstrate technical expertise through action.",
+    "reason2": "Simulate complex flows to validate UX/UI.",
+    "reason3": "Make abstract concepts like SHAP tangible.",
+    "live_stats": "LIVE STATISTICS",
+    "models_trained": "Models Trained"
+  }
+}
